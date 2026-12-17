@@ -86,6 +86,7 @@
 | Mirgo | [mirgo.top](https://mirgo.top/) |
 | mirrorstages.com | [mirrorstages.com](https://mirrorstages.com/) |
 | Mitup | [ai.mitup.ru](https://ai.mitup.ru/) |
+| MixAI | [imixai.xyz](https://imixai.xyz/) |
 | Mixlayer | [models.mixlayer.ai](https://models.mixlayer.ai/) |
 | 米云 | [momotoken.win](https://momotoken.win/) |
 | mlai.online | [mlai.online](https://mlai.online/) |
