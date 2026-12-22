@@ -88,6 +88,7 @@
 | goodreamapi.online | [goodreamapi.online](https://goodreamapi.online/) |
 | goofuture.com | [goofuture.com](https://goofuture.com/) |
 | gooogle.kdns.fr | [gooogle.kdns.fr](https://gooogle.kdns.fr/) |
+| Gorizont AI | [gorizont-ai.duckdns.org](https://gorizont-ai.duckdns.org/) |
 | GoRun | [api.gorun.cc](https://api.gorun.cc/) |
 | go.sbgpt.site | [go.sbgpt.site](https://go.sbgpt.site/) |
 | gotocc.xyz | [gotocc.xyz](https://gotocc.xyz/) |
