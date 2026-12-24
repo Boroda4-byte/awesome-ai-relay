@@ -49,7 +49,7 @@ The directory is sorted by site name.
 
 | Provider | Website | Registered |
 | --- | --- | --- |
-| Gorizont AI | [gorizont-ai.duckdns.org](https://gorizont-ai.duckdns.org/) | 2026-12-22 |
+| Gorizont AI | [gorizontai.com](https://gorizontai.com/) | 2026-12-22 |
 | Token115 | [openkodo.dev](https://openkodo.dev/) | 2026-11-17 |
 | cloudxin | [cloudxinapi.com](https://cloudxinapi.com/) | 2026-11-16 |
 | NiceAI | [niceai.dev](https://niceai.dev/) | 2026-11-15 |
